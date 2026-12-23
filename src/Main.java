@@ -13,9 +13,9 @@ import java.sql.SQLException;
 
 public class Main extends Application {
     //#region Запись информации для подключения
-    static String url = "jdbc:postgresql://Nikita-MSI:5432/TrafficsPoliceDataBase";
-    static String name = "postgres";
-    static String pass = "REDACTED_PASSWORD";
+    static String url = System.getenv("DB_URL");
+    static String name = System.getenv("DB_USER");
+    static String pass = System.getenv("DB_PASSWORD");
     //#endregion
     //#region Объявление выпадающих списков для добавления в них информации
     @FXML
